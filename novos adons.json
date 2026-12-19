@@ -4,12 +4,21 @@
     "name": "Elementum",
     "version": "0.1.114",
     "url": {
-      "android_arm": "https://www.mediafire.com/file/hkmh5e2sf9rs33t/plugin.video.elementum.zip/file"
+      "android_arm": "https://www.mediafire.com/file/86ofx2xwkrq1g06/plugin.video.elementum-Android32.zip"
     },
     "category": "Filmes Series",
     "repository": "Repositório Flixbox",
     "icon": "https://i.pinimg.com/1200x/5f/ab/70/5fab70735dd60fd711096ac514d94436.jpg",
-    "fanart": "https://i.pinimg.com/1200x/5f/ab/70/5fab70735dd60fd711096ac514d94436.jpg"
+    "fanart": "https://i.pinimg.com/1200x/5f/ab/70/5fab70735dd60fd711096ac514d94436.jpg",
+    "dependencies": [
+      "https://www.mediafire.com/file/dwjftzo2hbbzkr5/script.module.kodi-six.zip",
+      "https://www.mediafire.com/file/nhdrcbexdkb53e0/repository.elementumorg.zip",
+      "https://www.mediafire.com/file/ex5ygrzslcy61ya/script.module.requests.zip",
+      "https://www.mediafire.com/file/0q51x3dv5gke56v/script.module.idna.zip",
+      "https://www.mediafire.com/file/xgb7kujzsmx3lat/script.module.urllib3.zip",
+      "https://www.mediafire.com/file/2amkhz2c9vwgt1s/script.module.certifi.zip",
+      "https://www.mediafire.com/file/dzd7m0hssciaxx5/script.module.chardet.zip"
+    ]
   },
   {
     "type": "addon",
