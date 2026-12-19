@@ -1,6 +1,18 @@
 [
   {
     "type": "addon",
+    "name": "Elementum",
+    "version": "1.0.0",
+    "url": {
+      "android_arm": "https://www.mediafire.com/file/gu3vt4tt54wyhm0/plugin.video-32+bits.zip"
+    },
+    "category": "Filmes Series",
+    "repository": "Repositório Flixbox",
+    "icon": "https://i.pinimg.com/1200x/5f/ab/70/5fab70735dd60fd711096ac514d94436.jpg",
+    "fanart": "https://i.pinimg.com/1200x/5f/ab/70/5fab70735dd60fd711096ac514d94436.jpg"
+  },
+  {
+    "type": "addon",
     "name": "Super Servido",
     "version": "7.7.3.11",
     "url": "https://github.com/boxxml/QkFTRUZMSVg/raw/refs/heads/main/addons/repository.superservidorbrazuca.zip",
