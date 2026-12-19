@@ -2,9 +2,9 @@
   {
     "type": "addon",
     "name": "Elementum",
-    "version": "1.0.0",
+    "version": "0.1.114",
     "url": {
-      "android_arm": "https://www.mediafire.com/file/gu3vt4tt54wyhm0/plugin.video-32+bits.zip"
+      "android_arm": "https://www.mediafire.com/file/hkmh5e2sf9rs33t/plugin.video.elementum.zip/file"
     },
     "category": "Filmes Series",
     "repository": "Repositório Flixbox",
